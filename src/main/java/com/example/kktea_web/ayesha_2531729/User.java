@@ -4,81 +4,52 @@ import java.io.Serializable;
 import java.time.LocalDate;
 
 public abstract class User implements Serializable {
-    protected final int userId;
-    protected String fullName;
-    protected String email;
-    protected String mobileNo;
+    private static final long serialVersionUID = 1L;
+
+    protected String userID;
     protected String password;
-    protected String role;
-    protected String status;
-    protected LocalDate registrationDateTime;
+    protected String name;
+    protected String email;
+    protected LocalDate dob;
 
-    public User(int userId,
-                String fullName,
-                String email,
-                String mobileNo,
-                String password,
-                String role,
-                String status,
-                LocalDate registrationDateTime) {
-        this.userId = userId;
-        this.fullName = fullName;
-        this.email = email;
-        this.mobileNo = mobileNo;
+    public User(String userID, String password, String name, String email, LocalDate dob) {
+        this.userID = userID;
         this.password = password;
-        this.role = role;
-        this.status = status;
-        this.registrationDateTime = registrationDateTime;
-    }
-
-    public boolean signUp(int userId,
-                          String fullName,
-                          String email,
-                          String mobileNo,
-                          String password,
-                          String role) {
-        if (this.userId != userId || fullName == null || password == null || password.length() < 4) {
-            return false;
-        }
-        this.fullName = fullName;
+        this.name = name;
         this.email = email;
-        this.mobileNo = mobileNo;
-        this.password = password;
-        this.role = role;
-        this.status = "Active";
-        this.registrationDateTime = LocalDate.now();
-        return true;
+        this.dob = dob;
     }
 
-    public boolean verifyLogin(int inputId, String inputPassword) {
-        return this.userId == inputId
-                && this.password != null
-                && this.password.equals(inputPassword)
-                && "Active".equalsIgnoreCase(this.status);
+    public abstract String getRole();
+    public abstract String getDashboardFxml();
+
+    public static boolean validateUserID(String id) {
+        if (id == null) return false;
+        return id.matches("^[a-zA-Z0-9]{5}$");
     }
 
-    public void signOut() {
-        System.out.println("User ID " + userId + " (" + fullName + ") signed out.");
+    public static boolean validatePassword(String pass) {
+        if (pass == null) return false;
+        return pass.length() >= 4;
     }
 
-    // Abstract method overridden by subclasses
-    public abstract void loadDashboard();
-
-    public int getUserId() { return userId; }
-    public String getFullName() { return fullName; }
-    public void setFullName(String fullName) { this.fullName = fullName; }
-    public String getEmail() { return email; }
-    public void setEmail(String email) { this.email = email; }
-    public String getMobileNo() { return mobileNo; }
-    public void setMobileNo(String mobileNo) { this.mobileNo = mobileNo; }
+    // Standard getters
+    public String getUserID() { return userID; }
     public String getPassword() { return password; }
-    public void setPassword(String password) { this.password = password; }
-    public String getRole() { return role; }
-    public void setRole(String role) { this.role = role; }
-    public String getStatus() { return status; }
-    public void setStatus(String status) { this.status = status; }
-    public LocalDate getRegistrationDateTime() { return registrationDateTime; }
-    public void setRegistrationDateTime(LocalDate registrationDateTime) { this.registrationDateTime = registrationDateTime; }
+    public String getName() { return name; }
+    public String getEmail() { return email; }
+    public LocalDate getDob() { return dob; }
+
+    // Compatibility getters for existing models/controllers (e.g., U5G1_LeafQualityCheck)
+    public int getUserId() {
+        try {
+            return Integer.parseInt(userID.replaceAll("[^0-9]", ""));
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    public String getFullName() {
+        return name;
+    }
 }
-
-
