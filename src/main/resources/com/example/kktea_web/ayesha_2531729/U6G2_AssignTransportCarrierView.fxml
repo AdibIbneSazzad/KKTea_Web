@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.ayesha_2531729.U6G2_TransportCarrierController">
+   <children>
+      <ComboBox fx:id="teaGradeComboBox" layoutX="92.0" layoutY="69.0" prefWidth="150.0" />
+      <ComboBox fx:id="transportComboBox" layoutX="404.0" layoutY="69.0" prefWidth="150.0" />
+      <Text layoutX="14.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tea Grade:" wrappingWidth="66.80340576171875" />
+      <TableView fx:id="transportAssignmentTable" layoutX="183.0" layoutY="114.0" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="colTeaGrade" prefWidth="75.0" text="Tea Grade" />
+          <TableColumn fx:id="colTransport" prefWidth="123.33331298828125" text="Transport Carrier" />
+        </columns>
+      </TableView>
+      <Button layoutX="427.0" layoutY="328.0" mnemonicParsing="false" onAction="#backToDashboardOA" text="Back to Dashboard" />
+      <Button layoutX="199.0" layoutY="328.0" mnemonicParsing="false" onAction="#assignTransportCarrierOA" prefHeight="43.0" prefWidth="161.0" text="Assign Transport Carrier">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Text layoutX="288.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transport Carrier:" wrappingWidth="94.80340576171875" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.ayesha_2531729.U6G3_PostponeShipmentController">
+   <children>
+      <Button layoutX="147.0" layoutY="309.0" mnemonicParsing="false" onAction="#updateShipmentDateOA" prefHeight="51.0" prefWidth="172.0" text="Update Shipment Date">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </Button>
+      <Button layoutX="382.0" layoutY="322.0" mnemonicParsing="false" onAction="#backToDashboardOA" prefHeight="25.0" prefWidth="128.0" text="Back To Dashboard" />
+      <TableView fx:id="postponnedShipmentTable" layoutX="171.0" layoutY="109.0" prefHeight="159.0" prefWidth="273.0">
+        <columns>
+          <TableColumn fx:id="colTeaGrade" prefWidth="114.66668701171875" text="Tea Grade" />
+          <TableColumn fx:id="colNewDateForShipment" prefWidth="156.66664632161456" text="New Date for Shipment" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="teaGradeComboBox" layoutX="83.0" layoutY="49.0" prefWidth="150.0" />
+      <DatePicker fx:id="newShipmentDateDP" layoutX="405.0" layoutY="50.0" prefHeight="25.0" prefWidth="150.0" />
+      <Text layoutX="22.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tea Grade:" />
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text layoutX="289.0" layoutY="67.0" strokeType="OUTSIDE" strokeWidth="0.0" text="New Shipment Date:" />
+   </children>
+</AnchorPane>

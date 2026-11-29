@@ -1,0 +1,7 @@
+L101,North Block,12.0,90.0,Grade A (Premium)
+L102,East Slope,45.0,96.0,Grade A (Premium)
+L101,North Block,12.0,123.0,Grade A (Premium)
+L567,East Slope,10.0,78.0,Grade B (Standard)
+L900,North Block,56.0,1000.0,Grade C (Coarse)
+L101,North Block,12.0,100.0,Grade B (Standard)
+L101,North Block,12.0,67.0,Grade C (Coarse)

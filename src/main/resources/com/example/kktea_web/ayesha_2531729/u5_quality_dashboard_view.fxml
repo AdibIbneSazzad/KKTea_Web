@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="u5QualityDashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.ayesha_2531729.U5_quality_dashboardController">
+   <left>
+      <VBox prefHeight="375.0" prefWidth="168.0" style="-fx-background-color: green;" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#openLeafQualityCheckOA" prefHeight="26.0" prefWidth="145.0" text="Leaf Quality Check" />
+            <Button mnemonicParsing="false" onAction="#openSearchLotQualityOA" prefHeight="27.0" prefWidth="145.0" text="Search Lot Quality" />
+            <Button mnemonicParsing="false" onAction="#openMoistureStandardOA" prefHeight="31.0" prefWidth="145.0" text="Moisture Standard" />
+            <Button mnemonicParsing="false" onAction="#openHygieneAuditOA" prefHeight="32.0" prefWidth="146.0" text="Hygiene Audit Date" />
+            <Button mnemonicParsing="false" onAction="#openLotHoldStatusOA" prefHeight="28.0" prefWidth="146.0" text="Lot Hold Status" />
+            <Button mnemonicParsing="false" onAction="#openRetestLotSwapOA" prefHeight="31.0" prefWidth="146.0" text="Re-test Lot Swap" />
+            <Button mnemonicParsing="false" onAction="#openQualityGradeChartOA" prefHeight="31.0" prefWidth="145.0" text="Quality Grade chart" />
+            <Button mnemonicParsing="false" onAction="#openApplyForLeaveOA" prefHeight="29.0" prefWidth="146.0" text="Apply for Leave" />
+            <Button mnemonicParsing="false" onAction="#LogOutOA" prefHeight="30.0" prefWidth="145.0" text="Log Out" />
+         </children>
+      </VBox>
+   </left>
+   <top>
+      <MenuBar fx:id="mainBorderPane" BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <center>
+      <AnchorPane fx:id="labelForWelcome" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="welcomeLabel" layoutX="30.0" layoutY="116.0" prefHeight="92.0" prefWidth="388.0" text="Welcome to Quality &amp; Compliance Officer DashBoard">
+               <font>
+                  <Font name="System Bold Italic" size="14.0" />
+               </font></Label>
+         </children></AnchorPane>
+   </center>
+</BorderPane>

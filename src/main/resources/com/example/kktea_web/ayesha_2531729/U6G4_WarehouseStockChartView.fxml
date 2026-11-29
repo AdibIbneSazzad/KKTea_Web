@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.chart.PieChart?>
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.ayesha_2531729.U6G4_WarehouseStockChartController">
+    <children>
+        <PieChart fx:id="warehouseStockPieChart" layoutX="65.0" layoutY="14.0" prefHeight="315.0" prefWidth="470.0" />
+        <Button layoutX="150.0" layoutY="345.0" mnemonicParsing="false" onAction="#loadChartOA" text="Load Stock Chart" />
+        <Button layoutX="340.0" layoutY="345.0" mnemonicParsing="false" onAction="#backToDashboardOA" text="Back to Dashboard" />
+    </children>
+
+</AnchorPane>
