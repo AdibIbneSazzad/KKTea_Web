@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="414.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.ayesha_2531729.U5G5_HygieneAuditController">
+   <children>
+      <Text layoutX="14.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Factory Unit ID:" />
+      <Text layoutX="300.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Inspector Name:" />
+      <Text layoutX="35.0" layoutY="135.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Audit Date:" />
+      <TextField fx:id="unitIdTF" layoutX="102.0" layoutY="72.0" />
+      <TextField fx:id="inspectorNameTF" layoutX="405.0" layoutY="72.0" />
+      <DatePicker fx:id="auditDateDP" layoutX="102.0" layoutY="118.0" prefHeight="25.0" prefWidth="149.0" />
+      <TableView fx:id="hygeneAuditTable" layoutX="101.0" layoutY="157.0" prefHeight="200.0" prefWidth="355.0">
+        <columns>
+          <TableColumn fx:id="colFactoryUnitId" prefWidth="118.66665649414062" text="Factory Unit ID" />
+          <TableColumn fx:id="colInspectorName" prefWidth="115.33331298828125" text="Inspector Name" />
+            <TableColumn fx:id="colAuditDate" prefWidth="120.6666259765625" text="Audit Date" />
+        </columns>
+      </TableView>
+      <Button layoutX="447.0" layoutY="368.0" mnemonicParsing="false" onAction="#backToDashboardOA" text="Back to Dashboard" />
+      <Button layoutX="138.0" layoutY="368.0" mnemonicParsing="false" onAction="#assignHygeneAuditOA" prefHeight="41.0" prefWidth="204.0" text="Assign Hygene Audit">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
