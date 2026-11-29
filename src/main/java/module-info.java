@@ -4,6 +4,8 @@ module com.example.kktea_web {
 
     opens com.example.kktea_web to javafx.fxml;
     opens com.example.kktea_web.ayesha_2531729 to javafx.fxml, javafx.base;
+    opens Adib_2521015 to javafx.fxml;
 
     exports com.example.kktea_web;
+    exports Adib_2521015;
 }
