@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="589.0" prefWidth="655.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Tashfia_2521281.DistributionCenterStockController">
+   <children>
+      <Label layoutX="194.0" layoutY="14.0" text="Distribution Center Stock">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <Text layoutX="65.0" layoutY="112.0" strokeType="OUTSIDE" strokeWidth="0.0" text="From Center:" />
+      <TextField fx:id="fromCenterTF" layoutX="154.0" layoutY="95.0" />
+      <TextField fx:id="toCenterTF" layoutX="154.0" layoutY="133.0" />
+      <Text layoutX="65.0" layoutY="150.0" strokeType="OUTSIDE" strokeWidth="0.0" text="To Center:" />
+      <Text layoutX="54.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Product Quantity" />
+      <Text layoutX="353.0" layoutY="112.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transfer Date" />
+      <TextField fx:id="reasonTF" layoutX="446.0" layoutY="141.0" />
+      <Text layoutX="369.0" layoutY="157.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Reason" />
+      <Button layoutX="93.0" layoutY="233.0" mnemonicParsing="false" onAction="#stockTransferOA" text="Stock Transfers" />
+      <Button layoutX="239.0" layoutY="233.0" mnemonicParsing="false" onAction="#showTableOA" text="Show Table" />
+      <TableView fx:id="distributionCenterStockTV" layoutX="99.0" layoutY="329.0" prefHeight="200.0" prefWidth="466.0">
+        <columns>
+          <TableColumn fx:id="fromCenterTC" prefWidth="75.0" text="From Center" />
+          <TableColumn fx:id="ToCenterTC" prefWidth="81.0" text="To Center" />
+            <TableColumn fx:id="productQuantityTC" prefWidth="126.0" text="Product Quantity" />
+            <TableColumn fx:id="transferDateTC" prefWidth="101.0" text="Transfer Date" />
+            <TableColumn fx:id="reasonTC" prefWidth="82.0" text="Reason" />
+        </columns>
+      </TableView>
+      <DatePicker fx:id="transferDateDP" layoutX="434.0" layoutY="95.0" />
+      <ComboBox fx:id="productQuantityCM" layoutX="154.0" layoutY="175.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="561.0" prefWidth="632.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Tashfia_2521281.FinishedBatchesController">
+   <children>
+      <Label layoutX="210.0" layoutY="14.0" text="Finished Batches">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+      <Text layoutX="45.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch Id:" />
+      <TextField fx:id="batchIdTF" layoutX="118.0" layoutY="73.0" />
+      <TextField fx:id="gradeQuantitiesTF" layoutX="136.0" layoutY="109.0" />
+      <Text layoutX="33.0" layoutY="126.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Grade Quantities:" />
+      <TextField fx:id="numberOfPacksTF" layoutX="136.0" layoutY="145.0" />
+      <Text layoutX="33.0" layoutY="162.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number Of Packs:" />
+      <Text layoutX="331.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Packing Date:" />
+      <TextField fx:id="storageLocationTF" layoutX="452.0" layoutY="109.0" />
+      <Text layoutX="345.0" layoutY="126.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Storage Location" />
+      <TableView fx:id="finishedBatchesTV" layoutX="18.0" layoutY="290.0" prefHeight="200.0" prefWidth="566.0">
+        <columns>
+          <TableColumn fx:id="batchIdTC" prefWidth="75.0" text="Batch Id" />
+          <TableColumn fx:id="gradeQuantitiesTC" prefWidth="133.0" text="Grade Quantities" />
+            <TableColumn fx:id="numberOFPacksTC" prefWidth="132.0" text="Number Of Packs" />
+            <TableColumn fx:id="packingDateTC" prefWidth="111.0" text="Packing Date" />
+            <TableColumn fx:id="storageLocationTC" prefWidth="114.0" text="Storage Location" />
+        </columns>
+      </TableView>
+      <Button layoutX="65.0" layoutY="211.0" mnemonicParsing="false" onAction="#gradeAndQuantitesOA" text="Grades And Quantities" />
+      <Button layoutX="267.0" layoutY="211.0" mnemonicParsing="false" onAction="#showTableOA" text="Show Table" />
+      <DatePicker fx:id="packingDateDP" layoutX="423.0" layoutY="73.0" />
+   </children>
+</AnchorPane>

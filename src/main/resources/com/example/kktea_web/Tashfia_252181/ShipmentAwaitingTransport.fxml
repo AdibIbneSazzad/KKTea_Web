@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="568.0" prefWidth="659.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Tashfia_2521281.ShipmentAwaitingTransportController">
+   <children>
+      <Label layoutX="135.0" layoutY="7.0" text="Shipments Awaiting Transport">
+         <font>
+            <Font size="33.0" />
+         </font>
+      </Label>
+      <TextField fx:id="vehicleTF" layoutX="151.0" layoutY="113.0" />
+      <Text layoutX="80.0" layoutY="130.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vehicle:" />
+      <TextField fx:id="driverNameTF" layoutX="157.0" layoutY="158.0" />
+      <Text layoutX="65.0" layoutY="175.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Driver Name:" />
+      <Text layoutX="38.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Selected Shipments:" />
+      <TextField fx:id="driverPhoneTF" layoutX="471.0" layoutY="73.0" />
+      <Text layoutX="370.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Driver Phone:" />
+      <Text layoutX="370.0" layoutY="130.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Departure Date:" />
+      <TextField fx:id="transportCostTF" layoutX="477.0" layoutY="146.0" />
+      <Text layoutX="370.0" layoutY="163.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transport Cost:" />
+      <Button layoutX="100.0" layoutY="214.0" mnemonicParsing="false" onAction="#transportAssignmentOA" text="Transport Assignment" />
+      <Button layoutX="273.0" layoutY="214.0" mnemonicParsing="false" onAction="#showTableOA" text="Show Table" />
+      <TableView fx:id="shipmentAwaitingTransportTV" layoutX="23.0" layoutY="284.0" prefHeight="200.0" prefWidth="620.0">
+        <columns>
+          <TableColumn fx:id="selectedShipmentsTC" prefWidth="132.0" text="Selected Shipments" />
+          <TableColumn fx:id="vehicle" prefWidth="83.0" text="Vehicle" />
+            <TableColumn fx:id="driverNameTC" prefWidth="103.0" text="Driver Name" />
+            <TableColumn fx:id="driverPhoneTC" prefWidth="92.0" text="Driver Phone" />
+            <TableColumn fx:id="departureDateTC" prefWidth="106.0" text="Departure Date" />
+            <TableColumn fx:id="transportCostTC" prefWidth="103.0" text="Transport Cost" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="selectedShipmentsCM" layoutX="151.0" layoutY="73.0" prefWidth="150.0" />
+      <DatePicker fx:id="departureDateDP" layoutX="465.0" layoutY="113.0" />
+   </children>
+</AnchorPane>

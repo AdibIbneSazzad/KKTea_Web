@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="493.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Tashfia_2521281.IncomingLeafLotsController">
+   <left>
+      <VBox prefHeight="493.0" prefWidth="122.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#receiveLeafOA" prefHeight="27.0" prefWidth="100.0" text="Receive Leaf " />
+            <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#productionBatchesOA" text="Production Batches" />
+            <Button layoutX="10.0" layoutY="35.0" mnemonicParsing="false" onAction="#processStagesOA" text="Process Stages " />
+            <Button layoutX="10.0" layoutY="60.0" mnemonicParsing="false" onAction="#processLossOA" text="processing Loss" />
+            <Button layoutX="10.0" layoutY="87.0" mnemonicParsing="false" onAction="#productionTargetOA" text="production Target" />
+            <Button layoutX="10.0" layoutY="112.0" mnemonicParsing="false" onAction="#gradesAndQuantityOA" text="Grades And Quantities" />
+            <Button layoutX="10.0" layoutY="137.0" mnemonicParsing="false" onAction="#productionIssuesOA" text="production Issues" />
+            <Button layoutX="10.0" layoutY="162.0" mnemonicParsing="false" onAction="#productionReportsOA" text="production Reports" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Text fx:id="inc" layoutX="42.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Incoming Leaf Lots:" wrappingWidth="102.45703125" />
+            <Text layoutX="42.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Collected Weight:" wrappingWidth="102.45703125" />
+            <Text layoutX="42.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Received Weight::" wrappingWidth="102.45703125" />
+            <Text layoutX="42.0" layoutY="148.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Receiving Time:" wrappingWidth="102.45703125" />
+            <TextField fx:id="incomingLeafLotsTF" layoutX="163.0" layoutY="38.0" />
+            <TextField fx:id="collectedWeightTF" layoutX="163.0" layoutY="64.0" />
+            <TextField fx:id="receivedWeightTF" layoutX="163.0" layoutY="100.0" />
+            <TextField fx:id="receivingTimeTF" layoutX="163.0" layoutY="131.0" />
+            <TableView fx:id="receiveLeafTB" layoutX="-5.0" layoutY="272.0" prefHeight="200.0" prefWidth="479.0">
+              <columns>
+                <TableColumn fx:id="incomingLeafLotsTC" prefWidth="134.0" text="Incoming Leaf Lots" />
+                <TableColumn fx:id="collectedWeightTC" prefWidth="120.0" text="Collected Weight" />
+                  <TableColumn fx:id="receivedWeightTC" prefWidth="114.0" text="Received Weight" />
+                  <TableColumn fx:id="receivingTimeTC" prefWidth="121.0" text="Receiving Time" />
+              </columns>
+            </TableView>
+            <Button layoutX="196.0" layoutY="222.0" mnemonicParsing="false" onAction="#loadOA" text="Load" />
+            <Button layoutX="53.0" layoutY="172.0" mnemonicParsing="false" onAction="#saveOA" text="save" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="teaTypeTF" prefHeight="561.0" prefWidth="716.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Tashfia_2521281.ProductionTargetsController">
+   <children>
+      <Label layoutX="330.0" layoutY="14.0" />
+      <Label layoutX="330.0" layoutY="23.0" prefHeight="17.0" prefWidth="0.0" />
+      <Label layoutX="253.0" layoutY="16.0" text="Production Targets">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text layoutX="46.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tea Type:" />
+      <TextField fx:id="actualKgTF" layoutX="112.0" layoutY="110.0" />
+      <Text layoutX="46.0" layoutY="127.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Actual Kg:" />
+      <TextField fx:id="newTragetTF" layoutX="486.0" layoutY="70.0" />
+      <Text layoutX="388.0" layoutY="87.0" strokeType="OUTSIDE" strokeWidth="0.0" text="New Target:" />
+      <TextField fx:id="reasonTF" layoutX="492.0" layoutY="118.0" />
+      <Text layoutX="410.0" layoutY="135.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Reason:" />
+      <Button layoutX="47.0" layoutY="164.0" mnemonicParsing="false" onAction="#productionTargetsOA" text="Production Targets" />
+      <Button layoutX="280.0" layoutY="164.0" mnemonicParsing="false" onAction="#showTableOA" text="Show Table" />
+      <TableView fx:id="productionTargetsTV" layoutX="112.0" layoutY="248.0" prefHeight="200.0" prefWidth="490.0">
+        <columns>
+          <TableColumn fx:id="teaTypeTC" prefWidth="135.0" text="Tea Type" />
+          <TableColumn fx:id="actualKgTC" prefWidth="113.0" text="Actual Kg" />
+            <TableColumn fx:id="newTargetTC" prefWidth="119.0" text="New Target" />
+            <TableColumn fx:id="resonTC" prefWidth="122.0" text="Reason" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="teaTypeCM" layoutX="112.0" layoutY="70.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>
