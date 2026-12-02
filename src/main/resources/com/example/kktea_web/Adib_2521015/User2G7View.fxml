@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="dashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.Adib_2521015.U2G7_WorkforceStatisticsController">
+
+    <center>
+        <AnchorPane fx:id="MainAPfxid" prefHeight="795.0" prefWidth="1075.0" style="-fx-background-color: #f4f4f4;" BorderPane.alignment="CENTER">
+            <children>
+                <Text layoutX="25.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Workforce Statistics">
+                    <font><Font size="28.0" /></font>
+                </Text>
+                <Label layoutX="25.0" layoutY="85.0" text="Department:" />
+                <TextField fx:id="DepartmentTF" layoutX="140.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter department" />
+                <Label layoutX="420.0" layoutY="85.0" text="Current Headcount:" />
+                <TextField fx:id="Current_HeadcountTF" layoutX="535.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter current headcount" />
+                <Label layoutX="25.0" layoutY="140.0" text="Target Headcount:" />
+                <TextField fx:id="Target_HeadcountTF" layoutX="140.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter target headcount" />
+                <Label layoutX="420.0" layoutY="140.0" text="Effective Date:" />
+                <TextField fx:id="Effective_DateTF" layoutX="535.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter effective date" />
+                <HBox layoutX="120.0" layoutY="250.0" spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#SaveRecordBOA" prefHeight="35.0" prefWidth="120.0" text="Save" />
+                        <Button mnemonicParsing="false" onAction="#ShowTableBOA" prefHeight="35.0" prefWidth="120.0" text="Show Table" />
+                        <Button mnemonicParsing="false" onAction="#BackToDashboardBOA" prefHeight="35.0" prefWidth="160.0" text="Back to Dashboard" />
+                    </children>
+                </HBox>
+                <TableView fx:id="RecordTV" layoutX="25.0" layoutY="295.0" prefHeight="475.0" prefWidth="1000.0">
+                    <columns>
+                        <TableColumn fx:id="DepartmentCV" prefWidth="200.0" text="Department" />
+                        <TableColumn fx:id="Current_HeadcountCV" prefWidth="200.0" text="Current Headcount" />
+                        <TableColumn fx:id="Target_HeadcountCV" prefWidth="200.0" text="Target Headcount" />
+                        <TableColumn fx:id="Effective_DatefCV" prefWidth="200.0" text="Effective Date" />
+                        <TableColumn fx:id="ResultCV" prefWidth="120.0" text="Result" />
+                    </columns>
+                </TableView>
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

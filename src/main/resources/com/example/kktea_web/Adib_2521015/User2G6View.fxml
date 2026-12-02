@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="dashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.Adib_2521015.U2G6_PayrollRunsController">
+
+    <center>
+        <AnchorPane fx:id="MainAPfxid" prefHeight="795.0" prefWidth="1075.0" style="-fx-background-color: #f4f4f4;" BorderPane.alignment="CENTER">
+            <children>
+                <Text layoutX="25.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payroll Runs">
+                    <font><Font size="28.0" /></font>
+                </Text>
+                <Label layoutX="25.0" layoutY="85.0" text="Employee ID:" />
+                <TextField fx:id="Employee_IDTF" layoutX="140.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter employee id" />
+                <Label layoutX="420.0" layoutY="85.0" text="Adjustment Type:" />
+                <ComboBox fx:id="Adjustment_TypeCMB" layoutX="535.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Select adjustment type">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Bonus" />
+                            <String fx:value="Deduction" />
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+                <Label layoutX="25.0" layoutY="140.0" text="Amount:" />
+                <TextField fx:id="AmountTF" layoutX="140.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter amount" />
+                <Label layoutX="420.0" layoutY="140.0" text="Reason:" />
+                <ComboBox fx:id="ReasonCMB" layoutX="535.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Select reason">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Bonus" />
+                            <String fx:value="Deduction" />
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+                <HBox layoutX="120.0" layoutY="250.0" spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#SaveRecordBOA" prefHeight="35.0" prefWidth="120.0" text="Save" />
+                        <Button mnemonicParsing="false" onAction="#ShowTableBOA" prefHeight="35.0" prefWidth="120.0" text="Show Table" />
+                        <Button mnemonicParsing="false" onAction="#BackToDashboardBOA" prefHeight="35.0" prefWidth="160.0" text="Back to Dashboard" />
+                    </children>
+                </HBox>
+                <TableView fx:id="RecordTV" layoutX="25.0" layoutY="295.0" prefHeight="475.0" prefWidth="919.0">
+                    <columns>
+                        <TableColumn fx:id="Employee_IDCV" prefWidth="200.0" text="Employee ID" />
+                        <TableColumn fx:id="Adjustment_TypeCV" prefWidth="200.0" text="Adjustment Type" />
+                        <TableColumn fx:id="AmountCV" prefWidth="200.0" text="Amount" />
+                        <TableColumn fx:id="ReasonCV" prefWidth="200.0" text="Reason" />
+                        <TableColumn fx:id="ResultCV" prefWidth="120.0" text="Result" />
+                    </columns>
+                </TableView>
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

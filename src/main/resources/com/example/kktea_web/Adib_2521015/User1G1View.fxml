@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="dashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.Adib_2521015.U1G1_InventoryOverviewController">
+
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox prefHeight="795.0" prefWidth="228.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+            <children>
+
+                <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="DASHBOARD " wrappingWidth="234.13671875">
+                    <font>
+                        <Font size="30.0" />
+                    </font>
+                </Text>
+
+                <Button mnemonicParsing="false" onAction="#InventoryOverviewBAO" prefHeight="65.0" prefWidth="262.0" text="Inventory Overview" />
+
+                <Button mnemonicParsing="false" onAction="#OrganicInputRegisterBAO" prefHeight="57.0" prefWidth="260.0" text="Organic Input Register" />
+
+                <Button mnemonicParsing="false" onAction="#MaterialStockBAO" prefHeight="57.0" prefWidth="288.0" text="Material Stock" />
+
+                <Button mnemonicParsing="false" onAction="#IssueMaterialBAO" prefHeight="65.0" prefWidth="300.0" text="Issue Material" />
+
+                <Button mnemonicParsing="false" onAction="#PurchaseRequestsBAO" prefHeight="72.0" prefWidth="281.0" text="Purchase Requests" />
+
+                <Button mnemonicParsing="false" onAction="#SupplierListBAO" prefHeight="72.0" prefWidth="299.0" text="Supplier List" />
+
+                <Button mnemonicParsing="false" onAction="#OpenPurchaseOrdersBAO" prefHeight="82.0" prefWidth="327.0" text="Open Purchase Orders" />
+
+                <Button mnemonicParsing="false" onAction="#StockMovementBAO" prefHeight="100.0" prefWidth="321.0" text="Stock Movement" />
+
+                <Button mnemonicParsing="false" onAction="#LogoutBAO" prefHeight="101.0" prefWidth="249.0" text="Logout" textFill="RED">
+                    <font>
+                        <Font size="25.0" />
+                    </font>
+                </Button>
+
+            </children>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT -->
+    <center>
+        <AnchorPane prefHeight="795.0" prefWidth="847.0" style="-fx-background-color: #f4f4f4;" BorderPane.alignment="CENTER">
+            <children>
+
+                <!-- PAGE TITLE -->
+                <Text layoutX="25.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Inventory Overview">
+                    <font>
+                        <Font size="28.0" />
+                    </font>
+                </Text>
+
+                <!-- ITEM -->
+                <Label layoutX="25.0" layoutY="90.0" text="Item:" />
+
+                <TextField fx:id="ItemTF" layoutX="120.0" layoutY="85.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter item name" />
+
+                <!-- SYSTEM QUANTITY -->
+                <Label layoutX="420.0" layoutY="90.0" text="System Quantity:" />
+
+                <TextField fx:id="SystemQuantityTD" editable="false" layoutX="540.0" layoutY="85.0" prefHeight="30.0" prefWidth="180.0" promptText="System quantity" />
+
+                <!-- COUNTED QUANTITY -->
+                <Label layoutX="25.0" layoutY="145.0" text="Counted Quantity:" />
+
+                <TextField fx:id="CountedQuantityTD" layoutX="120.0" layoutY="140.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter counted quantity" />
+
+                <!-- ADJUSTMENT REASON -->
+                <Label layoutX="420.0" layoutY="145.0" text="Reason:" />
+
+                <ComboBox fx:id="ReasonCMB" layoutX="540.0" layoutY="140.0" prefHeight="30.0" prefWidth="180.0" promptText="Select reason" />
+
+                <!-- REMARKS -->
+                <Label layoutX="25.0" layoutY="200.0" text="Remarks:" />
+
+                <TextArea fx:id="RemarksTF" layoutX="120.0" layoutY="195.0" prefHeight="80.0" prefWidth="600.0" promptText="Enter remarks" />
+
+                <!-- BUTTONS -->
+                <HBox layoutX="120.0" layoutY="295.0" spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#SaveAdjustmentBAO" prefHeight="35.0" prefWidth="120.0" text="Save" />
+                        <Button mnemonicParsing="false" onAction="#ShowAdjustmentTableBAO" prefHeight="35.0" prefWidth="120.0" text="Show Table" />
+                        <Button mnemonicParsing="false" onAction="#BackToDashboardBAO" prefHeight="35.0" prefWidth="160.0" text="Back to Dashboard" />
+                    </children>
+                </HBox>
+
+                <!-- SAVED ADJUSTMENTS TABLE -->
+                <TableView fx:id="AdjustmentTV" layoutX="25.0" layoutY="350.0" prefHeight="370.0" prefWidth="700.0">
+                    <columns>
+
+                        <TableColumn fx:id="ItemCV" prefWidth="130.0" text="Item" />
+
+                        <TableColumn fx:id="CountedCV" prefWidth="100.0" text="Counted Qty" />
+
+                        <TableColumn fx:id="ReasonCVV" prefWidth="130.0" text="Reason" />
+
+                        <TableColumn fx:id="RemarksCV" prefWidth="190.0" text="Remarks" />
+
+                        <TableColumn fx:id="ResultCV" prefWidth="130.0" text="Result" />
+
+                    </columns>
+                </TableView>
+
+            </children>
+        </AnchorPane>
+    </center>
+
+</BorderPane>

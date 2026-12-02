@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="dashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.Adib_2521015.U2G3_LeaveRegisterController">
+
+    <center>
+        <AnchorPane prefHeight="795.0" prefWidth="1075.0" style="-fx-background-color: #f4f4f4;" BorderPane.alignment="CENTER">
+            <children>
+                <Text layoutX="25.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Leave Register">
+                    <font><Font size="28.0" /></font>
+                </Text>
+                <Label layoutX="25.0" layoutY="85.0" text="Employee ID:" />
+                <TextField fx:id="Employee_IDTF" layoutX="140.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter employee id" />
+                <Label layoutX="420.0" layoutY="85.0" text="Leave Type:" />
+                <ComboBox fx:id="Leave_TypeCMB" layoutX="535.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Select leave type">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Annual" />
+                            <String fx:value="Sick" />
+                            <String fx:value="Casual" />
+                            <String fx:value="Other" />
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+                <Label layoutX="25.0" layoutY="140.0" text="From Date:" />
+                <Label layoutX="420.0" layoutY="140.0" text="To Date:" />
+                <Label layoutX="25.0" layoutY="195.0" text="Reason:" />
+                <ComboBox fx:id="ReasonCMB" layoutX="140.0" layoutY="190.0" prefHeight="30.0" prefWidth="250.0" promptText="Select reason">
+                    <items>
+                        <FXCollections fx:factory="observableArrayList">
+                            <String fx:value="Annual" />
+                            <String fx:value="Sick" />
+                            <String fx:value="Casual" />
+                            <String fx:value="Other" />
+                        </FXCollections>
+                    </items>
+                </ComboBox>
+                <Label layoutX="420.0" layoutY="195.0" text="Balance Remaining:" />
+                <TextField fx:id="Balance_RemainingTF" layoutX="535.0" layoutY="190.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter balance remaining" />
+                <Label layoutX="25.0" layoutY="250.0" text="Supporting Document Reference:" />
+                <TextField fx:id="Supporting_Document_ReferencETF" layoutX="140.0" layoutY="245.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter supporting document reference" />
+                <HBox layoutX="120.0" layoutY="360.0" spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#SaveRecordBOA" prefHeight="35.0" prefWidth="120.0" text="Save" />
+                        <Button mnemonicParsing="false" onAction="#ShowTableBOA" prefHeight="35.0" prefWidth="120.0" text="Show Table" />
+                        <Button mnemonicParsing="false" onAction="#BackToDashboardBOA" prefHeight="35.0" prefWidth="160.0" text="Back to Dashboard" />
+                    </children>
+                </HBox>
+                <TableView fx:id="RecordTV" layoutX="25.0" layoutY="405.0" prefHeight="366.0" prefWidth="953.0">
+                    <columns>
+                        <TableColumn fx:id="Employee_IDCV" prefWidth="166.0" text="Employee ID" />
+                        <TableColumn fx:id="Leave_TypeCV" prefWidth="166.0" text="Leave Type" />
+                        <TableColumn fx:id="From_DateCV" prefWidth="166.0" text="From Date" />
+                        <TableColumn fx:id="To_DateCV" prefWidth="166.0" text="To Date" />
+                        <TableColumn fx:id="ReasonCV" prefWidth="166.0" text="Reason" />
+                        <TableColumn fx:id="ResultCV" prefWidth="120.0" text="Result" />
+                    </columns>
+                </TableView>
+            <DatePicker fx:id="ToDateDP" layoutX="538.0" layoutY="137.0" />
+            <DatePicker fx:id="fromDateDP" layoutX="140.0" layoutY="137.0" />
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

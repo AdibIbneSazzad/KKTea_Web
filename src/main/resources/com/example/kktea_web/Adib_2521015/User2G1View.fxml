@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane fx:id="dashboardBorderPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="795.0" prefWidth="1075.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kktea_web.Adib_2521015.U2G1_EmployeeRecordsController">
+    <left>
+        <VBox prefHeight="795.0" prefWidth="228.0" style="-fx-background-color: #000000;" BorderPane.alignment="CENTER">
+            <children>
+                <Text fill="WHITE" strokeType="OUTSIDE" strokeWidth="0.0" text="DASHBOARD " wrappingWidth="234.13671875"><font><Font size="30.0" /></font></Text>
+                <Button mnemonicParsing="false" onAction="#EmployeeRecordsBAO" prefHeight="75.0" prefWidth="234.0" text="Employee Records" />
+                <Button mnemonicParsing="false" onAction="#AttendanceBAO" prefHeight="57.0" prefWidth="260.0" text="Attendance" />
+                <Button mnemonicParsing="false" onAction="#LeaveManagementBAO" prefHeight="57.0" prefWidth="288.0" text="Leave Management" />
+                <Button mnemonicParsing="false" onAction="#AssignmentsBAO" prefHeight="65.0" prefWidth="300.0" text="Assignments" />
+                <Button mnemonicParsing="false" onAction="#CalculateWagesBAO" prefHeight="72.0" prefWidth="281.0" text="Calculate Wages" />
+                <Button mnemonicParsing="false" onAction="#PayrollBAO" prefHeight="72.0" prefWidth="299.0" text="Payroll" />
+                <Button mnemonicParsing="false" onAction="#WorkforceStatisticsBAO" prefHeight="82.0" prefWidth="327.0" text="Workforce Statistics" />
+                <Button mnemonicParsing="false" onAction="#HRReportsBAO" prefHeight="100.0" prefWidth="321.0" text="HR Reports" />
+                <Button mnemonicParsing="false" onAction="#LogoutBAO" prefHeight="101.0" prefWidth="249.0" text="Logout" textFill="#0077ff"><font><Font size="24.0" /></font></Button>
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <AnchorPane prefHeight="795.0" prefWidth="847.0" style="-fx-background-color: #f4f4f4;" BorderPane.alignment="CENTER">
+            <children>
+                <Text layoutX="25.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Employee Records">
+                    <font><Font size="28.0" /></font>
+                </Text>
+                <Label layoutX="25.0" layoutY="85.0" text="Name:" />
+                <TextField fx:id="NameTF" layoutX="140.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter name" />
+                <Label layoutX="420.0" layoutY="85.0" text="Date of Birth:" />
+                <TextField fx:id="Date_of_BirthTF" layoutX="535.0" layoutY="80.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter date of birth" />
+                <Label layoutX="25.0" layoutY="140.0" text="NID:" />
+                <TextField fx:id="NIDTF" layoutX="140.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter nid" />
+                <Label layoutX="420.0" layoutY="140.0" text="Contact No.:" />
+                <TextField fx:id="Contact_NoTF" layoutX="535.0" layoutY="135.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter contact no." />
+                <Label layoutX="25.0" layoutY="195.0" text="Worker Type:" />
+                <Label layoutX="420.0" layoutY="195.0" text="Department:" />
+                <Label layoutX="25.0" layoutY="250.0" text="Designation:" />
+                <TextField fx:id="DesignationTF" layoutX="140.0" layoutY="245.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter designation" />
+                <Label layoutX="420.0" layoutY="250.0" text="Joining Date:" />
+                <Label layoutX="25.0" layoutY="305.0" text="Daily Wage / Monthly Salary:" />
+                <TextField fx:id="Daily_Wage_Monthly_SalartTF" layoutX="140.0" layoutY="300.0" prefHeight="30.0" prefWidth="250.0" promptText="Enter daily wage / monthly salary" />
+                <HBox layoutX="120.0" layoutY="415.0" spacing="15.0">
+                    <children>
+                        <Button mnemonicParsing="false" onAction="#SaveRecordBOA" prefHeight="35.0" prefWidth="120.0" text="Save" />
+                        <Button mnemonicParsing="false" onAction="#ShowTableBOA" prefHeight="35.0" prefWidth="120.0" text="Show Table" />
+                        <Button mnemonicParsing="false" onAction="#BackToDashboardBOA" prefHeight="35.0" prefWidth="160.0" text="Back to Dashboard" />
+                    </children>
+                </HBox>
+                <TableView fx:id="RecordTV" layoutX="25.0" layoutY="460.0" prefHeight="310.0" prefWidth="700.0">
+                    <columns>
+                        <TableColumn fx:id="NameCV" prefWidth="116.0" text="Name" />
+                        <TableColumn fx:id="Date_of_BirthCV" prefWidth="116.0" text="Date of Birth" />
+                        <TableColumn fx:id="salaryCV" prefWidth="116.0" text="Salary" />
+                        <TableColumn fx:id="Contact_NoCV" prefWidth="116.0" text="Contact No." />
+                        <TableColumn fx:id="Worker_TypeCV" prefWidth="116.0" text="Worker Type" />
+                        <TableColumn fx:id="DepartmanrCV" prefWidth="120.0" text="Department" />
+                    </columns>
+                </TableView>
+            <DatePicker fx:id="JoiningDateDP" layoutX="535.0" layoutY="248.0" />
+            <ComboBox fx:id="DepartmentCMB" layoutX="535.0" layoutY="193.0" prefWidth="150.0" />
+            <ComboBox fx:id="WorkerTypeCMB" layoutX="140.0" layoutY="191.0" prefWidth="150.0" />
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>
